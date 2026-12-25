@@ -26,6 +26,18 @@ There is nothing to build or install.
 
 On phones, use the on-screen stick, sliders and buttons.
 
+## Play online
+
+Up to 8 people can share a game.
+
+1. One person chooses **Play online**, then **Host a game**, and sends the five-character code or the invite link to friends.
+2. Friends choose **Play online**, type the code and join.
+3. The host can start a race for everyone or switch on dogfights.
+
+Everyone sees the same players and destroyed buildings. Traffic, enemies and story missions are separate for each player. The game ends when the host leaves.
+
+Players connect directly to each other with [PeerJS](https://peerjs.com), using its free public matching service, so people in a game could see each other's internet address. Only play with people you know. Some networks block these connections.
+
 ## What's in it
 
 - Three cities, plus a lighthouse base with a workshop
@@ -37,4 +49,4 @@ Progress is saved in the browser you play in.
 
 ## Built with
 
-[Three.js](https://threejs.org) 0.160 (MIT licence), loaded from a CDN. Everything else is plain JavaScript in `index.html`.
+[Three.js](https://threejs.org) 0.160 (MIT licence), and [PeerJS](https://peerjs.com) 1.5.4 (MIT licence), both loaded from a CDN. Everything else is plain JavaScript in `index.html`.
