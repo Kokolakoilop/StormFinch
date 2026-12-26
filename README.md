@@ -22,7 +22,19 @@ There is nothing to build or install.
 | Land, talk, change suit | Enter |
 | Missions | B |
 | Retry a failed mission | Y |
-| Time of day / camera / pause | T / V / P |
+| Time of day / pause | T / P |
+| First person or chase camera | V |
+
+On foot:
+
+| Action | Keys |
+|---|---|
+| Look | Mouse (click once to capture it) or the arrow keys |
+| Walk and sidestep | W / A / S / D |
+| Sprint | Shift |
+| Shoot / aim | Left click / right click |
+| Reload | X |
+| Take off | Space |
 
 On phones, use the on-screen stick, sliders and buttons.
 
