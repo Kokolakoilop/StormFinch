@@ -62,3 +62,7 @@ Progress is saved in the browser you play in.
 ## Built with
 
 [Three.js](https://threejs.org) 0.160 (MIT licence), and [PeerJS](https://peerjs.com) 1.5.4 (MIT licence), both loaded from a CDN. Everything else is plain JavaScript in `index.html`.
+
+### If a friend can't join
+
+You don't need the same Wi-Fi. The game first tries a direct connection, then a relay, then an encrypted backup route through a public message server. If someone still can't join, have them open `check.html` on the same site: it shows which routes their network allows.
